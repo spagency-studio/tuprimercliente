@@ -20,19 +20,20 @@ naranja interna que lista lo que falta; en la consola del navegador también.
 
 | Dato | Clave en config.js | Si falta… |
 |---|---|---|
-| Precio de lanzamiento | `price` | No se muestra precio (hero, ticket, CTA fijo). |
+| ~~Precio de lanzamiento~~ | `price` | Confirmado: USD 24,90. |
 | Precio anterior | `previousPrice` | No se muestra tachado. Completarlo solo si existió. |
 | URL de checkout | `checkoutUrl` | Los botones llevan a la sección de compra; el de la oferta no hace nada. |
 | Plataforma de cobro | `paymentPlatform` | Se oculta "Pago seguro a través de…". |
 | Medios de pago | `paymentMethods` | Se oculta la línea. |
-| Modalidad de entrega | `delivery` | Se oculta la línea. |
+| ~~Modalidad de entrega~~ | `delivery` | Confirmado: entrega inmediata por correo. |
+| ~~Garantía~~ | `guarantee` | Confirmado: 7 días. Falta publicar la política (`refundUrl`). |
 | Correo de soporte | `supportEmail` | Se oculta en el footer. |
 | Términos / Privacidad / Devolución | `termsUrl`, `privacyUrl`, `refundUrl` | Se ocultan los enlaces. |
 | Meta Pixel | `metaPixelId` | No se carga ningún script de Meta. |
 | Portadas de bonos 03, 04 y 05 | `bonusCovers[3..5]` | La tarjeta usa su composición tipográfica. |
 | Capturas de planillas (bonos 04 y 05) | `bonusScreens[4..5]` | Ídem. |
 
-**Antes de publicar:** completar como mínimo `price`, `checkoutUrl`, `supportEmail`, `termsUrl`,
+**Antes de publicar:** completar como mínimo `checkoutUrl`, `refundUrl`, `supportEmail`, `termsUrl`,
 `privacyUrl` y, si se usa Pixel, `metaPixelId`.
 
 ### Portadas de bonos
@@ -44,8 +45,8 @@ Para agregar una portada: exportarla en WebP (~480 px de ancho, A4 vertical), gu
 `assets/img/` y poner la ruta en `bonusCovers`. Para las planillas, usar un recorte legible
 (no la planilla entera) en `bonusScreens`.
 
-> La portada del ebook dice "Incluye prompts + 2 bonos". Si existe una versión actualizada que
-> mencione los 5 bonos, reemplazar `assets/img/ebook-portada-*.webp` y `og-image.jpg`.
+La portada del ebook es la versión renovada ("Incluye prompts + bonos extra…"), entregada aparte
+del PDF. Para cambiarla: reemplazar `assets/img/ebook-portada-{480,800,1055}.webp` y `og-image.jpg`.
 
 ## Medición (Meta Ads)
 

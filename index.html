@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Caveat:wght@600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap">
-  <link rel="preload" as="image" href="assets/img/ebook-portada-800.webp" imagesrcset="assets/img/ebook-portada-480.webp 480w, assets/img/ebook-portada-800.webp 800w, assets/img/ebook-portada-1200.webp 1200w" imagesizes="(min-width: 1024px) 34vw, 62vw">
+  <link rel="preload" as="image" href="assets/img/ebook-portada-800.webp" imagesrcset="assets/img/ebook-portada-480.webp 480w, assets/img/ebook-portada-800.webp 800w, assets/img/ebook-portada-1055.webp 1055w" imagesizes="(min-width: 1024px) 34vw, 62vw">
 
   <link rel="stylesheet" href="assets/css/styles.css">
 
@@ -76,7 +76,7 @@
           <p class="buy__price" data-show-if="price">
             <span class="buy__old" data-show-if="previousPrice"><span class="sr-only">Antes </span><s data-field="previousPrice"></s></span>
             <span class="buy__now"><span class="sr-only">Precio de lanzamiento: </span><strong data-field="price"></strong></span>
-            <span class="buy__note">pago único</span>
+            <span class="buy__note">Pago único<span data-show-if="guarantee"> · <span data-field="guarantee"></span></span></span>
           </p>
         </div>
       </div>
@@ -92,7 +92,7 @@
           <figure class="stage__item stage__item--main" data-depth="1">
             <div class="float">
               <img src="assets/img/ebook-portada-800.webp"
-                   srcset="assets/img/ebook-portada-480.webp 480w, assets/img/ebook-portada-800.webp 800w, assets/img/ebook-portada-1200.webp 1200w"
+                   srcset="assets/img/ebook-portada-480.webp 480w, assets/img/ebook-portada-800.webp 800w, assets/img/ebook-portada-1055.webp 1055w"
                    sizes="(min-width: 1024px) 34vw, 62vw"
                    width="800" height="1132" fetchpriority="high"
                    alt="Portada de la guía «Tu primer cliente en dólares», de SP Agency">
@@ -235,6 +235,7 @@
               <li>5 bonos incluidos</li>
               <li>Pago único</li>
               <li data-show-if="delivery"><span data-field="delivery"></span></li>
+              <li data-show-if="guarantee"><span data-field="guarantee"></span></li>
               <li data-show-if="paymentMethods"><span>Medios de pago: <span data-field="paymentMethods"></span></span></li>
             </ul>
             <div class="ticket__foot">

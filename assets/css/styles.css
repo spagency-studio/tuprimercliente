@@ -169,7 +169,8 @@ s { text-decoration-color: var(--tomato); text-decoration-thickness: .12em; }
 .buy { margin-top: 26px; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; }
 .buy .btn { flex: 1 1 100%; order: 2; }
 .buy__price { order: 1; }
-.buy__price { display: flex; align-items: baseline; gap: 10px; font-family: var(--f-display); font-weight: 800; }
+.buy__price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; font-family: var(--f-display); font-weight: 800; }
+.buy__now strong, .buy__old, .ticket__price strong, .dock__price { white-space: nowrap; }
 .buy__now strong { font-size: 2rem; letter-spacing: -.02em; }
 .buy__old { color: var(--ink-soft); font-size: 1.15rem; }
 .buy__note { font-family: var(--f-text); font-weight: 500; font-size: .85rem; color: var(--ink-soft); }

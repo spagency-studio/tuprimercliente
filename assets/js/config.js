@@ -9,7 +9,7 @@ window.SITE_CONFIG = {
   /* ---- PRECIO ----------------------------------------------------------
      Texto tal cual se va a mostrar, con moneda incluida.
      Ej.: "USD 17" o "$ 24.900". */
-  price: null,          // PENDIENTE — precio de lanzamiento
+  price: 'USD 24,90',   // Precio de lanzamiento confirmado (moneda: confirmar que sea USD)
   previousPrice: null,  // PENDIENTE — solo si existe un precio anterior real
 
   /* ---- CHECKOUT --------------------------------------------------------
@@ -20,7 +20,8 @@ window.SITE_CONFIG = {
   /* ---- DATOS DE LA OFERTA ---------------------------------------------- */
   paymentPlatform: null,  // PENDIENTE — ej. "Hotmart"
   paymentMethods: null,   // PENDIENTE — ej. "Tarjeta de crédito, débito y Mercado Pago"
-  delivery: null,         // PENDIENTE — ej. "Acceso inmediato por email al confirmarse el pago"
+  delivery: 'Entrega inmediata por correo',
+  guarantee: 'Garantía de 7 días',  // Confirmada. Falta el texto legal → refundUrl
 
   /* ---- CONTACTO Y LEGALES --------------------------------------------- */
   supportEmail: null,     // PENDIENTE
