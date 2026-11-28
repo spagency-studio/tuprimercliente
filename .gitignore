@@ -1,0 +1,10 @@
+# Archivos del producto: nunca al repositorio público
+*.pdf
+*.xlsx
+*.xls
+*.csv
+*.ods
+*.docx
+*.zip
+/privado/
+.DS_Store
