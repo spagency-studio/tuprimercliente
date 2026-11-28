@@ -24,13 +24,13 @@ naranja interna que lista lo que falta; en la consola del navegador también.
 | Precio anterior | `previousPrice` | No se muestra tachado. Completarlo solo si existió. |
 | URL de checkout | `checkoutUrl` | Los botones llevan a la sección de compra; el de la oferta no hace nada. |
 | Plataforma de cobro | `paymentPlatform` | Se oculta "Pago seguro a través de…". |
-| Medios de pago | `paymentMethods` | Se oculta la línea. |
+| ~~Medios de pago~~ | `paymentMethods` | Confirmado: todos los medios de Argentina y efectivo. |
 | ~~Modalidad de entrega~~ | `delivery` | Confirmado: entrega inmediata por correo. |
 | ~~Garantía~~ | `guarantee` | Confirmado: 7 días. Falta publicar la política (`refundUrl`). |
-| Correo de soporte | `supportEmail` | Se oculta en el footer. |
+| ~~Correo de soporte~~ | `supportEmail` | Confirmado: spagencymkt@gmail.com. |
 | Términos / Privacidad / Devolución | `termsUrl`, `privacyUrl`, `refundUrl` | Se ocultan los enlaces. |
 | Meta Pixel | `metaPixelId` | No se carga ningún script de Meta. |
-| Portadas de bonos 03, 04 y 05 | `bonusCovers[3..5]` | La tarjeta usa su composición tipográfica. |
+| Portadas de bonos 03, 04 y 05 | `bonusCovers[3..5]` | Decisión: van sin portada (composición tipográfica). |
 | Capturas de planillas (bonos 04 y 05) | `bonusScreens[4..5]` | Ídem. |
 
 **Antes de publicar:** completar como mínimo `checkoutUrl`, `refundUrl`, `supportEmail`, `termsUrl`,
@@ -63,8 +63,8 @@ del PDF. Para cambiarla: reemplazar `assets/img/ebook-portada-{480,800,1055}.web
 1. Subir esta carpeta a un repositorio (puede ser público: **no contiene los PDF, planillas ni
    documentos internos**, solo imágenes promocionales y vistas parciales).
 2. Settings → Pages → Deploy from a branch → `main` / root.
-3. Si se usa dominio propio, actualizar `og:image` con la URL absoluta
-   (Facebook prefiere `https://tudominio.com/assets/img/og-image.jpg`).
+3. URL publicada: https://spagency-studio.github.io/tuprimercliente/ . Si se usa dominio propio,
+   actualizar `canonical`, `og:url` y `og:image` en `index.html`.
 
 **No subir** los PDF completos, las planillas, el informe de bonos ni el manual de marca: quedan
 en la plataforma de entrega. El `.gitignore` bloquea `*.pdf`, `*.xlsx`, `*.csv`, etc.

@@ -9,7 +9,7 @@ window.SITE_CONFIG = {
   /* ---- PRECIO ----------------------------------------------------------
      Texto tal cual se va a mostrar, con moneda incluida.
      Ej.: "USD 17" o "$ 24.900". */
-  price: 'USD 24,90',   // Precio de lanzamiento confirmado (moneda: confirmar que sea USD)
+  price: 'USD 24,90',   // Precio de lanzamiento confirmado
   previousPrice: null,  // PENDIENTE — solo si existe un precio anterior real
 
   /* ---- CHECKOUT --------------------------------------------------------
@@ -18,13 +18,13 @@ window.SITE_CONFIG = {
   checkoutUrl: null,    // PENDIENTE
 
   /* ---- DATOS DE LA OFERTA ---------------------------------------------- */
-  paymentPlatform: null,  // PENDIENTE — ej. "Hotmart"
-  paymentMethods: null,   // PENDIENTE — ej. "Tarjeta de crédito, débito y Mercado Pago"
+  paymentPlatform: null,  // Opcional — nombre de la plataforma (ej. "Hotmart"); oculto si es null
+  paymentMethods: 'todos los medios de Argentina y efectivo',
   delivery: 'Entrega inmediata por correo',
   guarantee: 'Garantía de 7 días',  // Confirmada. Falta el texto legal → refundUrl
 
   /* ---- CONTACTO Y LEGALES --------------------------------------------- */
-  supportEmail: null,     // PENDIENTE
+  supportEmail: 'spagencymkt@gmail.com',
   termsUrl: null,         // PENDIENTE — Términos y condiciones
   privacyUrl: null,       // PENDIENTE — Política de privacidad
   refundUrl: null,        // PENDIENTE — Política de devolución (solo si corresponde)
@@ -45,9 +45,9 @@ window.SITE_CONFIG = {
   bonusCovers: {
     1: 'assets/img/bono-01-apertura-480.webp',
     2: 'assets/img/bono-02-apertura-480.webp',
-    3: null,  // PENDIENTE — portada "Dónde están tus clientes"
-    4: null,  // PENDIENTE — portada "¿Cuánto cobro?"
-    5: null   // PENDIENTE — portada "Tu próximo cliente"
+    3: null,  // Sin portada (decisión de marca): composición tipográfica
+    4: null,
+    5: null
   },
 
   /* Capturas parciales y legibles de las planillas (no la planilla entera). */
