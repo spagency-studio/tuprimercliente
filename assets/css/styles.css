@@ -514,5 +514,9 @@ s { text-decoration-color: var(--tomato); text-decoration-thickness: .12em; }
 .legal p { color: var(--ink-soft); margin-top: 10px; max-width: 62ch; }
 .legal p strong { color: var(--ink); }
 .legal a:not(.btn) { color: var(--ink); text-underline-offset: 3px; word-break: break-word; }
-.legal__cta { margin-top: 48px; }
+.legal__list { margin-top: 10px; display: grid; gap: 6px; color: var(--ink-soft); max-width: 62ch; }
+.legal__list li { position: relative; padding-left: 22px; }
+.legal__list li::before { content: ""; position: absolute; left: 0; top: .62em; width: 10px; height: 3px; background: var(--tomato); }
+.legal__sign { margin-top: 44px; padding-top: 18px; border-top: 1.5px solid var(--line); }
+.legal__cta { margin-top: 32px; }
 @media (max-width: 559px) { .legal__meta div { grid-template-columns: 1fr; gap: 0; } }

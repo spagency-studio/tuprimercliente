@@ -27,8 +27,8 @@ naranja interna que lista lo que falta; en la consola del navegador también.
 | ~~Modalidad de entrega~~ | `delivery` | Confirmado: entrega inmediata por correo. |
 | ~~Garantía~~ | `guarantee` | Confirmado: 7 días. Falta publicar la política (`refundUrl`). |
 | ~~Correo de soporte~~ | `supportEmail` | Confirmado: spagencymkt@gmail.com. |
-| ~~Términos y condiciones~~ | `termsUrl` | `terminos.html`. **La sección 7 llegó cortada**: completarla (ver comentario PENDIENTE en el archivo). |
-| Política de privacidad | `privacyUrl` | Se oculta el enlace. La devolución está como letra chica en la sección de compra (`#devolucion`). |
+| ~~Términos y condiciones~~ | `termsUrl` | `terminos.html` (13 secciones, texto provisto por SP Agency). |
+| ~~Privacidad~~ | `privacyUrl` | Apunta a la sección 10 de los términos (`terminos.html#privacidad`). La devolución está como letra chica en la sección de compra (`#devolucion`). |
 | ~~Meta Pixel~~ | `metaPixelId` | Confirmado: 1680720343845336. |
 
 **Antes de publicar:** completar como mínimo `checkoutUrl`, `refundUrl`, `supportEmail`, `termsUrl`,
