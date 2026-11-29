@@ -34,25 +34,5 @@ window.SITE_CONFIG = {
      requireConsent: si es true, el Pixel se carga recién cuando la persona
      acepta el aviso de cookies. */
   metaPixelId: '1680720343845336',
-  requireConsent: true,
-
-  /* ---- PORTADAS DE LOS BONOS -----------------------------------------
-     Rutas a las portadas ORIGINALES de cada bono (WebP recomendado,
-     proporción A4 vertical). Mientras sean null, la tarjeta del bono se
-     muestra con su composición tipográfica.
-     Los bonos 01 y 02 usan por defecto su página de apertura dentro del
-     ebook (imagen real del PDF). */
-  bonusCovers: {
-    1: 'assets/img/bono-01-apertura-480.webp',
-    2: 'assets/img/bono-02-apertura-480.webp',
-    3: null,  // Sin portada (decisión de marca): composición tipográfica
-    4: null,
-    5: null
-  },
-
-  /* Capturas parciales y legibles de las planillas (no la planilla entera). */
-  bonusScreens: {
-    4: null,  // PENDIENTE — captura de la calculadora de precios
-    5: null   // PENDIENTE — captura del tablero comercial
-  }
+  requireConsent: true
 };

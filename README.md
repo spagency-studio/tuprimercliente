@@ -8,8 +8,7 @@ index.html               Página completa (5 secciones + footer)
 assets/css/styles.css    Sistema de diseño (variables del manual de marca) + animaciones
 assets/js/config.js      ← DATOS COMERCIALES: lo único que hay que editar para vender
 assets/js/main.js        Configuración, animaciones, Meta Pixel, checkout + UTM, CTA fijo mobile
-assets/img/              Imágenes WebP generadas desde el PDF original (portada, 3 páginas interiores,
-                         aperturas de los bonos 1 y 2), og-image.jpg, favicon
+assets/img/              Portadas (guía y bonos extra), 3 páginas interiores del PDF, og-image.jpg, favicon
 ```
 
 ## Datos pendientes (no inventados)
@@ -30,23 +29,15 @@ naranja interna que lista lo que falta; en la consola del navegador también.
 | ~~Correo de soporte~~ | `supportEmail` | Confirmado: spagencymkt@gmail.com. |
 | Términos / Privacidad | `termsUrl`, `privacyUrl` | Se ocultan los enlaces. La devolución está como letra chica en la sección de compra (`#devolucion`). |
 | ~~Meta Pixel~~ | `metaPixelId` | Confirmado: 1680720343845336. |
-| Portadas de bonos 03, 04 y 05 | `bonusCovers[3..5]` | Decisión: van sin portada (composición tipográfica). |
-| Capturas de planillas (bonos 04 y 05) | `bonusScreens[4..5]` | Ídem. |
 
 **Antes de publicar:** completar como mínimo `checkoutUrl`, `refundUrl`, `supportEmail`, `termsUrl`,
 `privacyUrl` y, si se usa Pixel, `metaPixelId`.
 
-### Portadas de bonos
-Los archivos de portada de los cinco bonos no estaban entre los recursos disponibles.
-- Bonos 01 y 02: se usan sus páginas de apertura reales dentro del ebook (pp. 82 y 89).
-- Bonos 03, 04 y 05: sin imagen hasta que se cargue la portada original.
-
-Para agregar una portada: exportarla en WebP (~480 px de ancho, A4 vertical), guardarla en
-`assets/img/` y poner la ruta en `bonusCovers`. Para las planillas, usar un recorte legible
-(no la planilla entera) en `bonusScreens`.
-
-La portada del ebook es la versión renovada ("Incluye prompts + bonos extra…"), entregada aparte
-del PDF. Para cambiarla: reemplazar `assets/img/ebook-portada-{480,800,1055}.webp` y `og-image.jpg`.
+### Portadas
+- Guía: `assets/img/ebook-portada-{480,800,1055}.webp` (portada renovada) + `og-image.jpg`.
+- Bonos: los 5 bonos vienen en **un solo archivo**, «Bonos extra para ordenarte y lanzarte».
+  Su portada está en `assets/img/bonos-extra-portada-{480,800}.webp` y se usa en el hero,
+  la sección de bonos (portada + índice de los 5 recursos) y la sección de compra.
 
 ## Medición (Meta Ads)
 

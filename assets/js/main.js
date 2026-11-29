@@ -28,31 +28,6 @@
   var y = document.querySelector('[data-year]');
   if (y) y.textContent = new Date().getFullYear();
 
-  // Portadas de bonos (hero + bento) y capturas de planillas
-  var covers = cfg.bonusCovers || {};
-  var screens = cfg.bonusScreens || {};
-  document.querySelectorAll('[data-bonus-cover]').forEach(function (img) {
-    var src = covers[img.getAttribute('data-bonus-cover')];
-    if (has(src)) img.src = src;
-  });
-  var titles = { 1: 'Kit copiá y pegá', 2: 'Inglés para no trabarte', 3: 'Dónde están tus clientes', 4: '¿Cuánto cobro?', 5: 'Tu próximo cliente' };
-  document.querySelectorAll('[data-cover-slot]').forEach(function (slot) {
-    var n = slot.getAttribute('data-cover-slot');
-    var screen = screens[n];
-    var src = covers[n];
-    var img = new Image();
-    img.loading = 'lazy'; img.decoding = 'async';
-    if (has(screen)) {
-      img.src = screen; img.className = 'screen';
-      img.alt = 'Captura de la planilla del bono ' + titles[n];
-    } else if (has(src)) {
-      img.src = src; img.className = 'cover';
-      img.alt = 'Portada del bono ' + titles[n];
-      img.width = 480; img.height = 679;
-    } else { return; }
-    slot.appendChild(img);
-    slot.closest('.tile').classList.add('has-cover');
-  });
 
   /* ------------------------------------------------------------------
      2. Checkout: URL real + conservación de UTM / fbclid
