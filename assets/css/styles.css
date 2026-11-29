@@ -355,6 +355,11 @@ s { text-decoration-color: var(--tomato); text-decoration-thickness: .12em; }
 .ticket__price strong { font-size: clamp(2.6rem, 2rem + 2vw, 3.6rem); letter-spacing: -.04em; line-height: 1; }
 .ticket__price s { font-size: 1.3rem; color: var(--ink-soft); }
 .ticket__platform { font-size: .85rem; color: var(--ink-soft); text-align: center; }
+.fineprint {
+  margin-top: 26px; max-width: 46em; padding-top: 14px; border-top: 1px solid rgba(21, 23, 43, .25);
+  font-size: .78rem; line-height: 1.55; color: var(--ink); opacity: .82; scroll-margin-top: 24px;
+}
+.fineprint a { color: inherit; text-underline-offset: 2px; }
 .offer__trust { margin-top: 22px; font-size: var(--fs-hand); transform: rotate(-1.5deg); }
 
 /* ==========================================================================

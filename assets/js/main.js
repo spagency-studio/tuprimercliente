@@ -57,7 +57,7 @@
   /* ------------------------------------------------------------------
      2. Checkout: URL real + conservación de UTM / fbclid
      ------------------------------------------------------------------ */
-  var KEEP = /^(utm_[a-z_]+|fbclid|gclid|ttclid|ref|src)$/i;
+  var KEEP = /^(utm_[a-z_]+|fbclid|gclid|ttclid|ref|src|sck|xcod)$/i;
   function checkoutHref() {
     if (!has(cfg.checkoutUrl)) return null;
     try {

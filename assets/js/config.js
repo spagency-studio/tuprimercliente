@@ -15,25 +15,25 @@ window.SITE_CONFIG = {
   /* ---- CHECKOUT --------------------------------------------------------
      URL completa del checkout (Hotmart, Mercado Pago, Lemon Squeezy, etc.).
      Los parámetros UTM y fbclid de la visita se agregan automáticamente. */
-  checkoutUrl: null,    // PENDIENTE
+  checkoutUrl: 'https://pay.hotmart.com/X108713245K',
 
   /* ---- DATOS DE LA OFERTA ---------------------------------------------- */
-  paymentPlatform: null,  // Opcional — nombre de la plataforma (ej. "Hotmart"); oculto si es null
+  paymentPlatform: 'Hotmart',
   paymentMethods: 'todos los medios de Argentina y efectivo',
   delivery: 'Entrega inmediata por correo',
-  guarantee: 'Garantía de 7 días',  // Confirmada. Falta el texto legal → refundUrl
+  guarantee: 'Garantía de 7 días',
 
   /* ---- CONTACTO Y LEGALES --------------------------------------------- */
   supportEmail: 'spagencymkt@gmail.com',
   termsUrl: null,         // PENDIENTE — Términos y condiciones
   privacyUrl: null,       // PENDIENTE — Política de privacidad
-  refundUrl: null,        // PENDIENTE — Política de devolución (solo si corresponde)
+  refundUrl: '#devolucion', // Letra chica al pie de la sección de compra
 
   /* ---- MEDICIÓN -------------------------------------------------------
      ID numérico del Meta Pixel. Sin ID no se carga ningún script de Meta.
      requireConsent: si es true, el Pixel se carga recién cuando la persona
      acepta el aviso de cookies. */
-  metaPixelId: null,      // PENDIENTE
+  metaPixelId: '1680720343845336',
   requireConsent: true,
 
   /* ---- PORTADAS DE LOS BONOS -----------------------------------------

@@ -22,14 +22,14 @@ naranja interna que lista lo que falta; en la consola del navegador también.
 |---|---|---|
 | ~~Precio de lanzamiento~~ | `price` | Confirmado: USD 24,90. |
 | Precio anterior | `previousPrice` | No se muestra tachado. Completarlo solo si existió. |
-| URL de checkout | `checkoutUrl` | Los botones llevan a la sección de compra; el de la oferta no hace nada. |
-| Plataforma de cobro | `paymentPlatform` | Se oculta "Pago seguro a través de…". |
+| ~~URL de checkout~~ | `checkoutUrl` | Confirmado: Hotmart. |
+| ~~Plataforma de cobro~~ | `paymentPlatform` | Confirmado: Hotmart. |
 | ~~Medios de pago~~ | `paymentMethods` | Confirmado: todos los medios de Argentina y efectivo. |
 | ~~Modalidad de entrega~~ | `delivery` | Confirmado: entrega inmediata por correo. |
 | ~~Garantía~~ | `guarantee` | Confirmado: 7 días. Falta publicar la política (`refundUrl`). |
 | ~~Correo de soporte~~ | `supportEmail` | Confirmado: spagencymkt@gmail.com. |
-| Términos / Privacidad / Devolución | `termsUrl`, `privacyUrl`, `refundUrl` | Se ocultan los enlaces. |
-| Meta Pixel | `metaPixelId` | No se carga ningún script de Meta. |
+| Términos / Privacidad | `termsUrl`, `privacyUrl` | Se ocultan los enlaces. La devolución está como letra chica en la sección de compra (`#devolucion`). |
+| ~~Meta Pixel~~ | `metaPixelId` | Confirmado: 1680720343845336. |
 | Portadas de bonos 03, 04 y 05 | `bonusCovers[3..5]` | Decisión: van sin portada (composición tipográfica). |
 | Capturas de planillas (bonos 04 y 05) | `bonusScreens[4..5]` | Ídem. |
 
@@ -52,8 +52,8 @@ del PDF. Para cambiarla: reemplazar `assets/img/ebook-portada-{480,800,1055}.web
 
 - **PageView** y **ViewContent**: al cargar la página (cuando hay Pixel y consentimiento).
 - **InitiateCheckout** + evento custom **ClickComprar** (`ubicacion`: hero / sticky / offer): al hacer clic en comprar.
-- **Purchase NO se dispara en esta página.** Configurarlo en la página de "gracias" de la plataforma
-  de cobro (la mayoría tiene integración nativa con Meta Pixel), o vía API de Conversiones.
+- **Purchase NO se dispara en esta página.** Se configura en Hotmart: Producto → Herramientas →
+  Pixel de seguimiento → Meta, con el mismo ID. Hotmart dispara Purchase al aprobarse el pago.
 - Consentimiento: con `requireConsent: true` el Pixel se carga recién al aceptar el aviso. La
   decisión se guarda en el navegador (`localStorage`).
 - UTM: `utm_*`, `fbclid`, `gclid`, `ttclid`, `ref` y `src` de la visita se agregan al link de checkout.
