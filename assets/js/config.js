@@ -25,7 +25,7 @@ window.SITE_CONFIG = {
 
   /* ---- CONTACTO Y LEGALES --------------------------------------------- */
   supportEmail: 'spagencymkt@gmail.com',
-  termsUrl: null,         // PENDIENTE — Términos y condiciones
+  termsUrl: 'terminos.html',
   privacyUrl: null,       // PENDIENTE — Política de privacidad
   refundUrl: '#devolucion', // Letra chica al pie de la sección de compra
 

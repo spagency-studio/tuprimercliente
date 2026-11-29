@@ -491,3 +491,28 @@ s { text-decoration-color: var(--tomato); text-decoration-thickness: .12em; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition-duration: .01ms !important; }
 }
+
+/* ==========================================================================
+   PÁGINAS LEGALES
+   ========================================================================== */
+.topbar a { text-decoration: none; }
+.legal { max-width: 760px; margin-inline: auto; padding: clamp(40px, 7vw, 88px) var(--gutter) var(--section); }
+.legal__title {
+  margin-top: 16px; font-family: var(--f-display); font-weight: 800;
+  font-size: clamp(2.4rem, 1.6rem + 3.6vw, 4.2rem); line-height: .98; letter-spacing: -.035em;
+}
+.legal__meta { margin: 28px 0 8px; display: grid; gap: 8px; padding: 18px 0; border-block: 1.5px solid var(--line); font-size: .95rem; }
+.legal__meta div { display: grid; grid-template-columns: 11em 1fr; gap: 12px; }
+.legal__meta dt { font-weight: 700; }
+.legal__meta dd { margin: 0; color: var(--ink-soft); }
+.legal section { padding-top: 36px; scroll-margin-top: 24px; }
+.legal h2 {
+  font-family: var(--f-display); font-weight: 800; letter-spacing: -.025em; line-height: 1.1;
+  font-size: clamp(1.35rem, 1.15rem + .8vw, 1.8rem); margin-bottom: 12px;
+}
+.legal h2 span { background: var(--lime); padding: 0 .2em; margin-right: .2em; }
+.legal p { color: var(--ink-soft); margin-top: 10px; max-width: 62ch; }
+.legal p strong { color: var(--ink); }
+.legal a:not(.btn) { color: var(--ink); text-underline-offset: 3px; word-break: break-word; }
+.legal__cta { margin-top: 48px; }
+@media (max-width: 559px) { .legal__meta div { grid-template-columns: 1fr; gap: 0; } }
